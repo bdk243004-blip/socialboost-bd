@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>SocialBoost BD | Social Media Growth</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e31;--muted:#a9b6ca;--text:#f7f9fc;--accent:#6ee7b7;--line:#26364e}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:linear-gradient(150deg,#101d32,#080d17 60%);color:var(--text);line-height:1.55}
+.wrap{max-width:980px;margin:auto;padding:22px}.nav{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:21px;font-weight:800}.brand span{color:var(--accent)}.pill{border:1px solid var(--line);padding:7px 12px;border-radius:30px;color:var(--muted);font-size:13px}
+.hero{padding:55px 0 30px}.tag{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.5px}.hero h1{font-size:clamp(32px,7vw,56px);line-height:1.13;margin:12px 0}.hero p{color:var(--muted);max-width:650px}.btn{display:inline-block;background:var(--accent);color:#082016;text-decoration:none;padding:12px 18px;border-radius:12px;font-weight:800;border:0;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}.platform,.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:17px}.platform b{display:block;margin-top:8px}.emoji{font-size:27px}.section{margin:35px 0}.section h2{font-size:24px;margin-bottom:7px}.sub{color:var(--muted);margin-top:0}.card{padding:22px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;font-size:14px;color:#dce5f2;margin-bottom:6px}input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0b1423;color:white;font:inherit}textarea{min-height:85px;resize:vertical}.full{grid-column:1/-1}.note{font-size:13px;color:var(--muted)}.notice{border-left:3px solid var(--accent);padding:10px 14px;background:#102b2a;border-radius:8px;color:#d8fff0;font-size:14px}.footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px;margin-top:38px}
+@media(max-width:650px){.grid{grid-template-columns:repeat(2,1fr)}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.hero{padding-top:38px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav"><div class="brand">Social<span>Boost</span> BD</div><div class="pill">বাংলাদেশ • Social Media</div></nav>
+  <header class="hero">
+    <div class="tag">GROW YOUR ONLINE PRESENCE</div>
+    <h1>আপনার সোশ্যাল মিডিয়া<br>আরও সুন্দরভাবে গড়ুন</h1>
+    <p>Facebook, TikTok, YouTube ও Instagram-এর জন্য কনটেন্ট প্রচার, পেজ সেটআপ এবং অডিয়েন্স গ্রোথ বিষয়ে অর্ডার/পরামর্শের অনুরোধ পাঠান।</p>
+    <a class="btn" href="#order">অর্ডার/অনুরোধ পাঠান ↓</a>
+  </header>
+
+  <section class="section">
+    <h2>আমাদের প্ল্যাটফর্ম</h2><p class="sub">যে প্ল্যাটফর্মে সহায়তা চান সেটি বেছে নিন।</p>
+    <div class="grid">
+      <div class="platform"><div class="emoji">📘</div><b>Facebook</b><span class="note">Page & profile growth</span></div>
+      <div class="platform"><div class="emoji">🎵</div><b>TikTok</b><span class="note">Content promotion</span></div>
+      <div class="platform"><div class="emoji">▶️</div><b>YouTube</b><span class="note">Channel growth</span></div>
+      <div class="platform"><div class="emoji">📸</div><b>Instagram</b><span class="note">Profile growth</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="order">
+    <h2>অর্ডার ফর্ম</h2><p class="sub">তথ্য পূরণ করে WhatsApp-এ পাঠান।</p>
+    <div class="card">
+      <form id="orderForm" class="formgrid">
+        <div><label for="platform">প্ল্যাটফর্ম</label><select id="platform" required><option value="">নির্বাচন করুন</option><option>Facebook</option><option>TikTok</option><option>YouTube</option><option>Instagram</option></select></div>
+        <div><label for="service">কী ধরনের সেবা চান?</label><select id="service" required><option value="">নির্বাচন করুন</option><option>কনটেন্ট/পেজ প্রমোশন</option><option>প্রোফাইল ও পেজ সেটআপ</option><option>ভিডিও/চ্যানেল অপটিমাইজেশন</option><option>অর্গানিক অডিয়েন্স গ্রোথ পরামর্শ</option><option>অন্যান্য</option></select></div>
+        <div class="full"><label for="url">আপনার পেজ/প্রোফাইল/ভিডিও লিংক</label><input id="url" type="url" placeholder="https://..." required></div>
+        <div><label for="name">আপনার নাম</label><input id="name" placeholder="নাম লিখুন" required></div>
+        <div><label for="contact">যোগাযোগ নম্বর</label><input id="contact" inputmode="tel" placeholder="01XXXXXXXXX" required></div>
+        <div class="full"><label for="details">অতিরিক্ত তথ্য</label><textarea id="details" placeholder="আপনার প্রয়োজন লিখুন"></textarea></div>
+        <div class="full"><div class="notice">নোট: আমরা ভুয়া followers/likes, বট, স্প্যাম বা কৃত্রিম engagement বিক্রি করি না। শুধু বৈধ প্রচার ও অর্গানিক গ্রোথ-সংক্রান্ত অনুরোধ গ্রহণ করা হয়।</div></div>
+        <div class="full"><button class="btn" type="submit">WhatsApp-এ অনুরোধ পাঠান</button><p class="note">প্রকাশের আগে নিচের কোডে আপনার WhatsApp নম্বর বসাতে হবে।</p></div>
+      </form>
+    </div>
+  </section>
+  <footer class="footer">© <span id="year"></span> SocialBoost BD. All rights reserved.<br>এটি একটি অর্ডার-রিকোয়েস্ট ওয়েবসাইট টেমপ্লেট। কোনো প্ল্যাটফর্মের সঙ্গে আনুষ্ঠানিকভাবে যুক্ত নয়।</footer>
+</div>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('orderForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const whatsappNumber='8801XXXXXXXXX'; // এখানে আপনার WhatsApp নম্বর দিন (দেশের কোডসহ, + ছাড়া)
+ if(whatsappNumber.includes('X')){alert('প্রথমে ওয়েবসাইটের কোডে আপনার WhatsApp নম্বর বসান।');return;}
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=`নতুন অর্ডার অনুরোধ%0Aপ্ল্যাটফর্ম: ${encodeURIComponent(v('platform'))}%0Aসেবা: ${encodeURIComponent(v('service'))}%0Aলিংক: ${encodeURIComponent(v('url'))}%0Aনাম: ${encodeURIComponent(v('name'))}%0Aযোগাযোগ: ${encodeURIComponent(v('contact'))}%0Aঅতিরিক্ত তথ্য: ${encodeURIComponent(v('details'))}`;
+ window.open(`https://wa.me/${whatsappNumber}?text=${msg}`,'_blank');
+});
+</script>
+</body></html>
